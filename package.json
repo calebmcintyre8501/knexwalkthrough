@@ -1,0 +1,28 @@
+{
+  "name": "knexwalkthrough",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+     "start": "knex migrate:latest && knex seed:run && node app.js",
+  "start-dev": "knex migrate:rollback && knex migrate:latest && knex seed:run && node app.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/calebmcintyre8501/knexwalkthrough.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/calebmcintyre8501/knexwalkthrough/issues"
+  },
+  "homepage": "https://github.com/calebmcintyre8501/knexwalkthrough#readme",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "knex": "^3.3.0",
+    "pg": "^8.23.0"
+  }
+}
